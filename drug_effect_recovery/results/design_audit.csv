@@ -1,0 +1,3 @@
+task,rows,participants,sessions,trials_per_participant_session,choice_rt_present,invalid_trials,action_onset_field,participant_fields
+delay,39060,62,3,210,39060,,FALSE,sex only
+effort,23250,62,3,125,23250,6,FALSE,sex only

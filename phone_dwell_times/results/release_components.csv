@@ -1,0 +1,6 @@
+component,files,what_it_measures
+unlock,215,binary phone lock/unlock state
+running_apps,24,background-app proxy; 24-person subset
+general_EMA,1,day-level self-report; used only as a prior-day predictor
+COVID_EMA,1,pandemic-specific day-level self-report
+daily_sensing,1,processed daily covariates; no event timing
